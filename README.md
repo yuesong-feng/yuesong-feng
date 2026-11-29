@@ -10,8 +10,6 @@
 🧑‍💻 Worked in Alibaba (Intern) 2021  
 🧑‍💻 Worked in Tencent (Intern) 2020
 
-🎹 Fun fact: Enjoy playing the piano, classical guitar, alto recorder
-
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuesong-feng&theme=default)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuesong-feng&theme=default)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yuesong-feng&theme=default)
